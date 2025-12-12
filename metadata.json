@@ -1,0 +1,5 @@
+{
+  "name": "ACI Movilnet POS",
+  "description": "Sistema de Punto de Venta profesional para tienda de celulares con gestión de inventario, tasas de cambio y financiamiento (Cashea, etc.).",
+  "requestFramePermissions": []
+}
